@@ -1,5 +1,7 @@
 Flask
 Flask-SQLAlchemy
-gunicorn
 marshmallow
 Flask-Migrate
+python-dotenv
+flask-cors
+Flask
